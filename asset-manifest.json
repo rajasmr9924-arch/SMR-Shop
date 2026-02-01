@@ -1,0 +1,34 @@
+{
+  "files": {
+    "main.css": "/smr-shop/static/css/main.3982bb5f.css",
+    "main.js": "/smr-shop/static/js/main.0ad9e6f1.js",
+    "static/media/wireless-charger.jpg": "/smr-shop/static/media/wireless-charger.a68cfaa55c6f030f2391.jpg",
+    "static/media/bluetooth-keyboard.jpg": "/smr-shop/static/media/bluetooth-keyboard.01bfe6f4b63e1aaad3e9.jpg",
+    "static/media/backpack.jpg": "/smr-shop/static/media/backpack.7cafafcfc4f5076218fb.jpg",
+    "static/media/usb-hub.jpg": "/smr-shop/static/media/usb-hub.ad3e64ebd75f55729f6d.jpg",
+    "static/media/tripod.jpg": "/smr-shop/static/media/tripod.e50825a24839d705e993.jpg",
+    "static/media/smartwatch.jpg": "/smr-shop/static/media/smartwatch.366171e73e964b53ed8c.jpg",
+    "static/media/speaker.jpg": "/smr-shop/static/media/speaker.dd7962eafe162e2b6169.jpg",
+    "static/media/headphones.jpg": "/smr-shop/static/media/headphones.202c3a70036f7ac4a876.jpg",
+    "static/media/fitness-band.jpg": "/smr-shop/static/media/fitness-band.696a5f1f02640022c27b.jpg",
+    "static/media/action-camera.jpg": "/smr-shop/static/media/action-camera.86e0c586a79788ef9e4a.jpg",
+    "static/media/powerbank.jpg": "/smr-shop/static/media/powerbank.080be73c403cc72b92b7.jpg",
+    "static/media/smart-bulb.jpg": "/smr-shop/static/media/smart-bulb.e277fc02943b7d6dff54.jpg",
+    "static/media/gaming-mouse.jpg": "/smr-shop/static/media/gaming-mouse.f4adfff1300ef006c636.jpg",
+    "static/media/keyboard.jpg": "/smr-shop/static/media/keyboard.6646b11527021bc1ab03.jpg",
+    "static/media/security-camera.jpg": "/smr-shop/static/media/security-camera.8e05933b78f39e36e3c3.jpg",
+    "static/media/hard-drive.jpg": "/smr-shop/static/media/hard-drive.7dd896d8d2d71435957e.jpg",
+    "static/media/webcam.jpg": "/smr-shop/static/media/webcam.b8551f10262988fcb917.jpg",
+    "static/media/earbuds.jpg": "/smr-shop/static/media/earbuds.4980337207b728b25402.jpg",
+    "static/media/desk-lamp.jpg": "/smr-shop/static/media/desk-lamp.1f8372f97850a6cd86b9.jpg",
+    "static/media/monitor-stand.jpg": "/smr-shop/static/media/monitor-stand.c681edc6046b7cd1b8b5.jpg",
+    "static/media/wireless-mouse.jpg": "/smr-shop/static/media/wireless-mouse.8776613ff421909be1c5.jpg",
+    "index.html": "/smr-shop/index.html",
+    "main.3982bb5f.css.map": "/smr-shop/static/css/main.3982bb5f.css.map",
+    "main.0ad9e6f1.js.map": "/smr-shop/static/js/main.0ad9e6f1.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3982bb5f.css",
+    "static/js/main.0ad9e6f1.js"
+  ]
+}
